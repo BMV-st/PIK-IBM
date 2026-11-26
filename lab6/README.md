@@ -223,6 +223,7 @@ def handle(user_id, text):
 
  ## 8. Шаблон диаграммы для варианта с тремя состояниями показан ниже.
 
+<img width="2720" height="1320" alt="fsm_three_state_bot_template" src="https://github.com/user-attachments/assets/552d9450-a53c-4ad0-97b7-52319e210a75" />
 
 
 - **S0, S1, S2** — названия состояний из варианта. Для кофейного бота это «выбор напитка», «выбор размера» и «подтверждение».
